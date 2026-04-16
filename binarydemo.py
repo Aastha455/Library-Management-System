@@ -1,0 +1,15 @@
+import pickle
+outfile=open('pickle.dat','wb')
+pickle.dump(45,outfile)
+pickle.dump(56.6,outfile)
+pickle.dump('programming is fun',outfile)
+pickle.dump([2,6,5,9,3,5],outfile)
+outfile.close()
+
+infile=open('pickle.dat','rb')
+print(pickle.load(infile))
+print(pickle.load(infile))
+print(pickle.load(infile))
+print(pickle.load(infile))
+print(pickle.load(infile))
+infile.close() 
